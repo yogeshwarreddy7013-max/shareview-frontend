@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: shareview-frontend
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
